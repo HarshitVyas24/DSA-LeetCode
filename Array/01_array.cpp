@@ -46,12 +46,26 @@ void bubbleSort(int arr[] , int n){
     prtArr(arr , n);
 }
  
+
+void insertionSort(int arr[] , int n){
+
+    for(int i =0 ; i<=n-1 ; i++){
+        int j = i;
+
+        while(j>0 && arr[j-1] > arr[j]){
+            swap(arr[j-1] , arr[j]);
+            j--;
+        }
+    }
+    prtArr(arr , n);
+}
 int main()
 {
-    int arr[]= {1,2,3,4,5};
+    int arr[]= {14,9,15,12,6,8,13};
     int n = sizeof(arr)/sizeof(int);
 
     // selectionSort(arr , n);
-    bubbleSort(arr , n);
+    // bubbleSort(arr , n);
+    insertionSort(arr , n);
     return 0 ;
 }
