@@ -28,13 +28,30 @@ void selectionSort(int arr[] , int n){
     prtArr(arr , n);
 }
 
+void bubbleSort(int arr[] , int n){
 
+    for(int i= 0; i<n-1 ; i++){
+
+        int didSwap = 0;
+        for(int j = 0 ; j<n-i-1 ; j++){
+            int k = j+1 ; 
+            if(arr[j] > arr[k]){
+                swap(arr[j] , arr[k]);
+                didSwap = 1;
+            }
+        }
+        if(didSwap  == 0) break; 
+        cout<<"runs\n";   
+    }
+    prtArr(arr , n);
+}
  
 int main()
 {
-    int arr[]= {12,46,24,52,20,9};
+    int arr[]= {1,2,3,4,5};
     int n = sizeof(arr)/sizeof(int);
 
-    selectionSort(arr , n);
+    // selectionSort(arr , n);
+    bubbleSort(arr , n);
     return 0 ;
 }
